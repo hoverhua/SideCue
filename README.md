@@ -15,18 +15,18 @@ Mac 可以分别录入系统通话音频和麦克风，也可以用一个麦克�
 使用 macOS 和 Xcode 26 或更新版本，安装对应的命令行工具。Mac 版支持 macOS 14 及以上版本。
 
 ```bash
-./scripts/build-app.sh
+bash scripts/build-app.sh
 open dist/SideCue.app
 ```
 
-完整构建会从上游下载说话人识别组件。若只想先体验转写和手动区分发言人，运行 `./scripts/build-app.sh --lite`。脚本默认生成供本机运行的签名应用，`--dmg` 可同时生成磁盘映像。
+完整构建会从上游下载说话人识别组件。若只想先体验转写和手动区分发言人，运行 `bash scripts/build-app.sh --lite`。脚本默认生成供本机运行的签名应用，`--dmg` 可同时生成磁盘映像。
 
 ## 在 iPhone 或 iPad 上构建
 
 需要安装 iOS SDK 的 Xcode 26 或更新版本，App 支持 iOS / iPadOS 17 及以上版本。
 
 ```bash
-./scripts/prepare-ios.sh
+bash scripts/prepare-ios.sh
 open iOS/SideCue.xcodeproj
 ```
 
@@ -34,7 +34,7 @@ open iOS/SideCue.xcodeproj
 
 ## 测试
 
-在仓库根目录运行 `swift test` 执行 Mac 测试。要验证本机说话人识别，可先运行 `./scripts/prepare-voice.sh`，再执行 `SIDECUE_TEST_VOICE=1 swift test --filter RoomVoiceTests`。
+在仓库根目录运行 `swift test` 执行 Mac 测试。要验证本机说话人识别，可先运行 `bash scripts/prepare-voice.sh`，再执行 `SIDECUE_TEST_VOICE=1 swift test --filter RoomVoiceTests`。
 
 iOS 的语音回归测试使用本地生成的测试音频。准备好 macOS 的 Samantha、Tingting、Eddy（简体普通话）和 Meijia（台湾中文）朗读声线后，在仓库根目录运行以下命令，再选一个 iOS 模拟器，在 Xcode 中执行 Product → Test。
 
