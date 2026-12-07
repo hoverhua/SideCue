@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>cn.sidecue.desktop</string>
+<key>CFBundleName</key><string>SideCue</string>
+<key>CFBundleDisplayName</key><string>SideCue 言伴</string>
+<key>CFBundleExecutable</key><string>SideCue</string>
+<key>CFBundleIconFile</key><string>SideCue</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>14</string>
+<key>CFBundleShortVersionString</key><string>0.4.2</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>言伴使用麦克风转写你的实际发言，也可在面对面模式下记录双方发言。</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>言伴使用设备端语音识别，把发言转成文字并生成回答提示。</string>
+<key>NSScreenCaptureUsageDescription</key><string>在线通话时，言伴通过系统音频捕捉对方的声音。应用只处理音频。</string>
+<key>NSAudioCaptureUsageDescription</key><string>言伴使用系统声音转写在线通话中对方的发言。</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+</dict></plist>
