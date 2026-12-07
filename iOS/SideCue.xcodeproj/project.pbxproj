@@ -1,0 +1,836 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		F8BAD3A62868444E8E3157F1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/ConversationTransfer.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		A24DDBDD88AE4368AAD5E88B = {
+			isa = PBXBuildFile;
+			fileRef = F8BAD3A62868444E8E3157F1;
+		};
+		F84DB72E13D8440089D907D1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/AnswerBody.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		9AEFAA49E52E4B94B84970DF = {
+			isa = PBXBuildFile;
+			fileRef = F84DB72E13D8440089D907D1;
+		};
+		EA60542BBABA29AFD65FC8CB = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/AudioCapture.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		53B914C5C942BA34840B4D3C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/AnalyzerTranscription.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		AB455C539F42ED77693A7562 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/LegacyTranscription.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		20DFEE8A28169586C2D77B2E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/RoomVoiceProfile.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		E208A76F2A52458A42BC0E2F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/Conversation.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		8D7E1FB839489FCA32D324D2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/SessionArchive.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		09DE05207598E0DDB0B3684D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/SessionStore.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		471267CCCFD3775BAAE9C458 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/CueProvider.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		1FD0E80EDD11EF593ABB3059 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/ModelSettings.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		6D93BF5BC49B3DAB2187880C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/RemoteModelFields.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		AE378E1260438691671AFED7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/PreparationImporter.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		FC0016E6AD390EBEDDA35560 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/PreparationEditor.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		7537A9BD31B4493B84C04A6F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/InterviewPractice.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		A5274DA4C250415FA30530F2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/InterviewPracticeView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		C02348D87A434369938A1C43 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/ResumeBuilder.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		0E381C7E5F0149D5A5B987F7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/TranscriptionLanguages.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		AF19B02D00EE45F4AD9931A1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Tests/SideCueTests/InterviewPracticeTests.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		15C3934D9D70D238CC36D0EA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ../Sources/SideCue/SessionPreparation.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		C4FF67CE8584A629E1016C09 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UI;
+			sourceTree = "<group>";
+		};
+		B598A7501A5054AC6B1505C1 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		C4F0CFD766B1DFC8784DBE8E = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		79A2B1F368B9FED0022554A4 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		0723DDF294C87392E8B01F19 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = SOURCE_ROOT;
+		};
+		BDBBF0D03F73150B263CEBDA = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = SOURCE_ROOT;
+		};
+		5371E32FF19DC91672A01999 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = ../.build/voice-cache/campplus.onnx;
+			sourceTree = SOURCE_ROOT;
+		};
+		657C5101CC98FCF54005120A = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder;
+			path = ../.build/ios-voice/PhoneBilingual;
+			sourceTree = SOURCE_ROOT;
+		};
+		63A20885C70502E64480CB09 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/LICENSE-3DSpeaker.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		E11593471FF241DB256B8C2C = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/LICENSE-ONNXRuntime.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		6D4D7AD0EA7F8781E4D09601 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/LICENSE-sherpa-onnx.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		81E43B12CDD9480F8D721423 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/LICENSE-kaldifst.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		80F2E30900A52F37370E4400 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/NOTICE.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		5BB11AB1D5B0569B9D5CAE51 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = ../Packaging/Voice/ThirdPartyNotices-ONNXRuntime.txt;
+			sourceTree = SOURCE_ROOT;
+		};
+		C2B134FEADA065A6F4F4A9D7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.xcframework;
+			path = ../.build/ios-voice/SherpaOnnxC.xcframework;
+			sourceTree = SOURCE_ROOT;
+		};
+		68F0A07D44D4FAC6048D5C4A = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = SideCueMobile.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		109EB3F8942E997D4E2DDB7D = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = SideCueMobileTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6AD99864D323B8CC145CB503 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = SideCueMobileUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		C11ABE11569B17A9D388559A = {
+			isa = PBXGroup;
+			name = Products;
+			children = (
+				68F0A07D44D4FAC6048D5C4A,
+				109EB3F8942E997D4E2DDB7D,
+				6AD99864D323B8CC145CB503,
+			);
+			sourceTree = "<group>";
+		};
+		A80E01A801204B27B0B691C2 = {
+			isa = PBXGroup;
+			name = Shared;
+			children = (
+				F8BAD3A62868444E8E3157F1,
+				F84DB72E13D8440089D907D1,
+				EA60542BBABA29AFD65FC8CB,
+				53B914C5C942BA34840B4D3C,
+				AB455C539F42ED77693A7562,
+				20DFEE8A28169586C2D77B2E,
+				E208A76F2A52458A42BC0E2F,
+				8D7E1FB839489FCA32D324D2,
+				09DE05207598E0DDB0B3684D,
+				471267CCCFD3775BAAE9C458,
+				1FD0E80EDD11EF593ABB3059,
+				6D93BF5BC49B3DAB2187880C,
+				AE378E1260438691671AFED7,
+				FC0016E6AD390EBEDDA35560,
+				7537A9BD31B4493B84C04A6F,
+				A5274DA4C250415FA30530F2,
+				C02348D87A434369938A1C43,
+				0E381C7E5F0149D5A5B987F7,
+				AF19B02D00EE45F4AD9931A1,
+				15C3934D9D70D238CC36D0EA,
+			);
+			sourceTree = "<group>";
+		};
+		437F85B65E3F0242EB5DDFFD = {
+			isa = PBXGroup;
+			name = "Offline resources";
+			children = (
+				5371E32FF19DC91672A01999,
+				657C5101CC98FCF54005120A,
+				63A20885C70502E64480CB09,
+				E11593471FF241DB256B8C2C,
+				6D4D7AD0EA7F8781E4D09601,
+				81E43B12CDD9480F8D721423,
+				80F2E30900A52F37370E4400,
+				5BB11AB1D5B0569B9D5CAE51,
+			);
+			sourceTree = "<group>";
+		};
+		26501AC784259FE2ED8F360C = {
+			isa = PBXGroup;
+			name = Frameworks;
+			children = (
+				C2B134FEADA065A6F4F4A9D7,
+			);
+			sourceTree = "<group>";
+		};
+		0E1BF75EE86898B6B17A6895 = {
+			isa = PBXGroup;
+			children = (
+				C4FF67CE8584A629E1016C09,
+				B598A7501A5054AC6B1505C1,
+				A80E01A801204B27B0B691C2,
+				0723DDF294C87392E8B01F19,
+				BDBBF0D03F73150B263CEBDA,
+				437F85B65E3F0242EB5DDFFD,
+				26501AC784259FE2ED8F360C,
+				C4F0CFD766B1DFC8784DBE8E,
+				79A2B1F368B9FED0022554A4,
+				C11ABE11569B17A9D388559A,
+			);
+			sourceTree = "<group>";
+		};
+		002530DE698FD156289A3958 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile;
+				INFOPLIST_FILE = Info.plist;
+				SIDECUE_EXAMPLES_BASE_URL = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+		};
+		4054C22804031206ACCDB528 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile;
+				INFOPLIST_FILE = Info.plist;
+				SIDECUE_EXAMPLES_BASE_URL = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+		};
+		D363DE1D9DEA9B6352D3B068 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				002530DE698FD156289A3958,
+				4054C22804031206ACCDB528,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DAC714922AE2F70B4F1EA686 = {
+			isa = PBXBuildFile;
+			fileRef = EA60542BBABA29AFD65FC8CB;
+		};
+		0FA1A8E40FA5856FB68A77CF = {
+			isa = PBXBuildFile;
+			fileRef = 53B914C5C942BA34840B4D3C;
+		};
+		45E7BD8C4EBFB05934D35923 = {
+			isa = PBXBuildFile;
+			fileRef = AB455C539F42ED77693A7562;
+		};
+		8D2FB3574B7026A6AEB3AAA9 = {
+			isa = PBXBuildFile;
+			fileRef = 20DFEE8A28169586C2D77B2E;
+		};
+		C73FD5747D76EAFC8AC5F55C = {
+			isa = PBXBuildFile;
+			fileRef = E208A76F2A52458A42BC0E2F;
+		};
+		E37E733F4C1E9364272EC701 = {
+			isa = PBXBuildFile;
+			fileRef = 8D7E1FB839489FCA32D324D2;
+		};
+		801EC0695ACA0A10DA2AF3B6 = {
+			isa = PBXBuildFile;
+			fileRef = 09DE05207598E0DDB0B3684D;
+		};
+		36EDA4AB9F65507A7546B99D = {
+			isa = PBXBuildFile;
+			fileRef = 471267CCCFD3775BAAE9C458;
+		};
+		45EB43AB9E974451FD6D899F = {
+			isa = PBXBuildFile;
+			fileRef = 1FD0E80EDD11EF593ABB3059;
+		};
+		530BBB44B3FF93FD23A4B323 = {
+			isa = PBXBuildFile;
+			fileRef = 6D93BF5BC49B3DAB2187880C;
+		};
+		1CCF8CF1B864635E7D5C721D = {
+			isa = PBXBuildFile;
+			fileRef = AE378E1260438691671AFED7;
+		};
+		163DC994EE197797D432FD2F = {
+			isa = PBXBuildFile;
+			fileRef = FC0016E6AD390EBEDDA35560;
+		};
+		70CC015104E347BA9A3A7187 = {
+			isa = PBXBuildFile;
+			fileRef = 7537A9BD31B4493B84C04A6F;
+		};
+		8E795039EDB4432AABCEC374 = {
+			isa = PBXBuildFile;
+			fileRef = A5274DA4C250415FA30530F2;
+		};
+		DA2CE6DC35C940F3B93B6F3F = {
+			isa = PBXBuildFile;
+			fileRef = C02348D87A434369938A1C43;
+		};
+		F4F34C6A9116428C9A6C50BD = {
+			isa = PBXBuildFile;
+			fileRef = 0E381C7E5F0149D5A5B987F7;
+		};
+		3D5EEA09FF432523925DC9A1 = {
+			isa = PBXBuildFile;
+			fileRef = 15C3934D9D70D238CC36D0EA;
+		};
+		2B91B9B0426080EA5CFDF9AF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAC714922AE2F70B4F1EA686,
+				9AEFAA49E52E4B94B84970DF,
+				A24DDBDD88AE4368AAD5E88B,
+				0FA1A8E40FA5856FB68A77CF,
+				45E7BD8C4EBFB05934D35923,
+				8D2FB3574B7026A6AEB3AAA9,
+				C73FD5747D76EAFC8AC5F55C,
+				E37E733F4C1E9364272EC701,
+				801EC0695ACA0A10DA2AF3B6,
+				36EDA4AB9F65507A7546B99D,
+				45EB43AB9E974451FD6D899F,
+				530BBB44B3FF93FD23A4B323,
+				1CCF8CF1B864635E7D5C721D,
+				163DC994EE197797D432FD2F,
+				70CC015104E347BA9A3A7187,
+				8E795039EDB4432AABCEC374,
+				DA2CE6DC35C940F3B93B6F3F,
+				F4F34C6A9116428C9A6C50BD,
+				3D5EEA09FF432523925DC9A1,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46E1A5BDD4627A0D19DD500B = {
+			isa = PBXBuildFile;
+			fileRef = C2B134FEADA065A6F4F4A9D7;
+		};
+		2FBA4C2235CFF797506F468E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46E1A5BDD4627A0D19DD500B,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD4F320512A96EF729F016C8 = {
+			isa = PBXBuildFile;
+			fileRef = 0723DDF294C87392E8B01F19;
+		};
+		F5B721AF7B7C291A08AA7AAA = {
+			isa = PBXBuildFile;
+			fileRef = 5371E32FF19DC91672A01999;
+		};
+		D9335EA4DBE15EFBE744CAA3 = {
+			isa = PBXBuildFile;
+			fileRef = 657C5101CC98FCF54005120A;
+		};
+		6B72F3ADD1D952BC2F8CC711 = {
+			isa = PBXBuildFile;
+			fileRef = 63A20885C70502E64480CB09;
+		};
+		64E1EBD65311F12EC1663C38 = {
+			isa = PBXBuildFile;
+			fileRef = E11593471FF241DB256B8C2C;
+		};
+		255C85E12D711898534B6A7C = {
+			isa = PBXBuildFile;
+			fileRef = 6D4D7AD0EA7F8781E4D09601;
+		};
+		D77EC73709AD4A6FBE24B077 = {
+			isa = PBXBuildFile;
+			fileRef = 81E43B12CDD9480F8D721423;
+		};
+		1FDF57070BFE1D2BD2F09FA9 = {
+			isa = PBXBuildFile;
+			fileRef = 80F2E30900A52F37370E4400;
+		};
+		5E9432F3B11E7C2EC0E870F0 = {
+			isa = PBXBuildFile;
+			fileRef = 5BB11AB1D5B0569B9D5CAE51;
+		};
+		5DA13116A141787F47A48FD9 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD4F320512A96EF729F016C8,
+				F5B721AF7B7C291A08AA7AAA,
+				D9335EA4DBE15EFBE744CAA3,
+				6B72F3ADD1D952BC2F8CC711,
+				64E1EBD65311F12EC1663C38,
+				255C85E12D711898534B6A7C,
+				D77EC73709AD4A6FBE24B077,
+				1FDF57070BFE1D2BD2F09FA9,
+				5E9432F3B11E7C2EC0E870F0,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA8668464328142E671FB66A = {
+			isa = PBXBuildFile;
+			fileRef = C2B134FEADA065A6F4F4A9D7;
+			settings = {
+				ATTRIBUTES = (
+					CodeSignOnCopy,
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		EC6BF6EF662947EA941F2DC9 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA8668464328142E671FB66A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			name = "Embed Frameworks";
+		};
+		A289CAEB0795B56737CC2F34 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D363DE1D9DEA9B6352D3B068;
+			buildPhases = (
+				2B91B9B0426080EA5CFDF9AF,
+				2FBA4C2235CFF797506F468E,
+				5DA13116A141787F47A48FD9,
+				EC6BF6EF662947EA941F2DC9,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C4FF67CE8584A629E1016C09,
+				B598A7501A5054AC6B1505C1,
+			);
+			name = SideCueMobile;
+			productName = SideCueMobile;
+			productReference = 68F0A07D44D4FAC6048D5C4A;
+			productType = com.apple.product-type.application;
+		};
+		A028F513F6384EDB61B7DD7E = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9B95D647810F615DE92ECCC;
+			proxyType = 1;
+			remoteGlobalIDString = A289CAEB0795B56737CC2F34;
+			remoteInfo = SideCueMobile;
+		};
+		F54641BE568FCA05C581C70C = {
+			isa = PBXTargetDependency;
+			target = A289CAEB0795B56737CC2F34;
+			targetProxy = A028F513F6384EDB61B7DD7E;
+		};
+		C3336766B4331B8A5A452C72 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SideCueMobile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SideCueMobile";
+			};
+		};
+		DFAD01AD0112965950922D00 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SideCueMobile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SideCueMobile";
+			};
+		};
+		44713C33210A0DF0BB9A0FDF = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3336766B4331B8A5A452C72,
+				DFAD01AD0112965950922D00,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF19B02D00EE45F4AD9931A2 = {
+			isa = PBXBuildFile;
+			fileRef = AF19B02D00EE45F4AD9931A1;
+		};
+		A751A09F57394675C264F2AD = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF19B02D00EE45F4AD9931A2,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBA8EAC2CC328FA8B3653A45 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B9D0D70B20D4061FC8839B3 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44713C33210A0DF0BB9A0FDF;
+			buildPhases = (
+				A751A09F57394675C264F2AD,
+				EBA8EAC2CC328FA8B3653A45,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F54641BE568FCA05C581C70C,
+			);
+			fileSystemSynchronizedGroups = (
+				C4F0CFD766B1DFC8784DBE8E,
+			);
+			name = SideCueMobileTests;
+			productName = SideCueMobileTests;
+			productReference = 109EB3F8942E997D4E2DDB7D;
+			productType = com.apple.product-type.bundle.unit-test;
+		};
+		D76011D9EDB2CB204BAFDE1A = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9B95D647810F615DE92ECCC;
+			proxyType = 1;
+			remoteGlobalIDString = A289CAEB0795B56737CC2F34;
+			remoteInfo = SideCueMobile;
+		};
+		CDFE445E92154DC5A0060AA9 = {
+			isa = PBXTargetDependency;
+			target = A289CAEB0795B56737CC2F34;
+			targetProxy = D76011D9EDB2CB204BAFDE1A;
+		};
+		6B6941FD4FB463B505DD2580 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				TEST_TARGET_NAME = SideCueMobile;
+			};
+		};
+		F4348FF3C6EF4678F098EE5E = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.sidecue.mobile.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				TEST_TARGET_NAME = SideCueMobile;
+			};
+		};
+		4DD12FB029E3C5BA10486221 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B6941FD4FB463B505DD2580,
+				F4348FF3C6EF4678F098EE5E,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		004FBF4533AC1F9796BD34ED = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC402C7EE07AE867D63C0F54 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144616DBFA5DD8551D264E92 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DD12FB029E3C5BA10486221;
+			buildPhases = (
+				004FBF4533AC1F9796BD34ED,
+				DC402C7EE07AE867D63C0F54,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDFE445E92154DC5A0060AA9,
+			);
+			fileSystemSynchronizedGroups = (
+				79A2B1F368B9FED0022554A4,
+			);
+			name = SideCueMobileUITests;
+			productName = SideCueMobileUITests;
+			productReference = 6AD99864D323B8CC145CB503;
+			productType = com.apple.product-type.bundle.ui-testing;
+		};
+		923BAAEDE5F5E51CC04C9BBB = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+		};
+		44739473A0F1863FE4510EDD = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+		};
+		2794FF0E7D83707A37A59D3E = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				923BAAEDE5F5E51CC04C9BBB,
+				44739473A0F1863FE4510EDD,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9B95D647810F615DE92ECCC = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A289CAEB0795B56737CC2F34 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					1B9D0D70B20D4061FC8839B3 = {
+						TestTargetID = A289CAEB0795B56737CC2F34;
+					};
+					144616DBFA5DD8551D264E92 = {
+						TestTargetID = A289CAEB0795B56737CC2F34;
+					};
+				};
+			};
+			buildConfigurationList = 2794FF0E7D83707A37A59D3E;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				Base,
+				en,
+			);
+			mainGroup = 0E1BF75EE86898B6B17A6895;
+			productRefGroup = C11ABE11569B17A9D388559A;
+			projectDirPath = "";
+			projectRoot = "";
+			preferredProjectObjectVersion = 77;
+			targets = (
+				A289CAEB0795B56737CC2F34,
+				1B9D0D70B20D4061FC8839B3,
+				144616DBFA5DD8551D264E92,
+			);
+		};
+	};
+	rootObject = E9B95D647810F615DE92ECCC;
+}
