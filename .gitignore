@@ -1,0 +1,29 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.p8
+*.p12
+*.mobileprovision
+.env
+.env.*
+!.env.example
+
+# Locally recorded or synthesized speech fixtures require separate redistribution rights.
+/iOS/Tests/*.m4a
+/iOS/Tests/*.wav
+
+# Local distribution files and developer signing material
+/AppStore/
+/Packaging/AppStoreExport.plist
+DerivedData/
+*.cer
+*.pfx
+*.key
+*.dSYM/
+__pycache__/
