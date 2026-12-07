@@ -50,7 +50,7 @@ iOS 默认采用内置示例。自托管公开示例时，运行 `python3 backen
 
 ## 许可证与致谢
 
-项目源码的使用条件见 [LICENSE](LICENSE)。语音框架及资源由构建脚本从各自的上游下载，许可证和声明见 [Packaging/Voice](Packaging/Voice/) 与 [iOS 语音资源声明](iOS/Audio/Mandarin-NOTICE.txt)。
+项目源码已公开，项目自身的授权条款待维护者确认。语音框架及资源由构建脚本从各自的上游下载，许可证和声明见 [Packaging/Voice](Packaging/Voice/) 与 [iOS 语音资源声明](iOS/Audio/Mandarin-NOTICE.txt)。
 
 - 设备端中英双语转写使用 X-ASR 流式转写权重，由 sherpa-onnx 提供 ONNX 版本。[X-ASR](https://huggingface.co/GilgameshWind/X-ASR-zh-en) · [sherpa-onnx 模型说明](https://k2-fsa.github.io/sherpa/onnx/x-asr/index.html)
 - 面对面发言人识别使用 3D-Speaker 的 CAM++。语音运行时使用 sherpa-onnx 和 ONNX Runtime。[CAM++](https://modelscope.cn/models/iic/speech_campplus_sv_zh_en_16k-common_advanced) · [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
