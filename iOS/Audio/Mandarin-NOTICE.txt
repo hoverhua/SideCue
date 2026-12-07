@@ -1,0 +1,4 @@
+X-ASR-zh-en, 480 ms streaming Zipformer transducer with punctuation.
+Model and token table distributed under Apache License 2.0.
+Model source: https://huggingface.co/GilgameshWind/X-ASR-zh-en
+ONNX release: https://k2-fsa.github.io/sherpa/onnx/x-asr/index.html
