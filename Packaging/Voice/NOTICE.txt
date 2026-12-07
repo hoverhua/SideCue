@@ -1,0 +1,21 @@
+SideCue room speaker identification
+
+CAM++ Chinese/English 16 kHz (advanced)
+3D-Speaker / iic, Apache License 2.0
+https://modelscope.cn/models/iic/speech_campplus_sv_zh_en_16k-common_advanced
+ONNX conversion distributed by the sherpa-onnx project:
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models
+
+sherpa-onnx v2.0.3, Apache License 2.0
+Copyright the sherpa-onnx authors and contributors.
+https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3
+
+kaldifst v1.9.0, Apache License 2.0
+The upstream legal notices and license are in LICENSE-kaldifst.txt.
+https://github.com/k2-fsa/kaldifst/blob/v1.9.0/LICENSE
+Dependency version pinned by sherpa-onnx:
+https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.3/cmake/kaldifst.cmake
+
+ONNX Runtime v1.28.2, MIT License
+Copyright Microsoft Corporation.
+https://github.com/microsoft/onnxruntime/tree/v1.28.2
